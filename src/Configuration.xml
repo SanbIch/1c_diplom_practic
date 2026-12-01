@@ -253,6 +253,7 @@
 			<Subsystem>Организация</Subsystem>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
+			<Catalog>Преподаватели</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
