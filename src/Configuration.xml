@@ -250,6 +250,8 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>Организация</Subsystem>
+			<Catalog>Подразделения</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
