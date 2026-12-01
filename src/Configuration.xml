@@ -257,6 +257,7 @@
 			<Catalog>Преподаватели</Catalog>
 			<Catalog>ОбразовательныеПрограммы</Catalog>
 			<Catalog>УчебныеПериоды</Catalog>
+			<Catalog>УчебныеГруппы</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
