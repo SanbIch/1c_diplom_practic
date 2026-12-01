@@ -256,6 +256,7 @@
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>
 			<Catalog>ОбразовательныеПрограммы</Catalog>
+			<Catalog>УчебныеПериоды</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
