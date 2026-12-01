@@ -250,10 +250,12 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>УчебнаяЧасть</Subsystem>
 			<Subsystem>Организация</Subsystem>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>
+			<Catalog>ОбразовательныеПрограммы</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
