@@ -250,6 +250,7 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
+			<Subsystem>ЖурналЗанятий</Subsystem>
 			<Subsystem>УчебнаяЧасть</Subsystem>
 			<Subsystem>Организация</Subsystem>
 			<Catalog>Подразделения</Catalog>
@@ -259,6 +260,7 @@
 			<Catalog>УчебныеПериоды</Catalog>
 			<Catalog>УчебныеГруппы</Catalog>
 			<Catalog>Студенты</Catalog>
+			<Catalog>Дисциплины</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
