@@ -261,6 +261,8 @@
 			<Catalog>УчебныеГруппы</Catalog>
 			<Catalog>Студенты</Catalog>
 			<Catalog>Дисциплины</Catalog>
+			<Catalog>УчебныеКорпуса</Catalog>
+			<Catalog>Аудитории</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
