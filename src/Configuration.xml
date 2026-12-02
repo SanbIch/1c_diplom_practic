@@ -266,6 +266,7 @@
 			<Catalog>Аудитории</Catalog>
 			<Catalog>ПричиныПропусков</Catalog>
 			<Catalog>ВидыПодтверждающихДокументов</Catalog>
+			<Document>Занятие</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
