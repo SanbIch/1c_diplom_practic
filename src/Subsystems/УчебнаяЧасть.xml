@@ -17,6 +17,7 @@
 			<Picture/>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УчебныеГруппы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Студенты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ОбразовательныеПрограммы</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УчебныеПериоды</xr:Item>
 			</Content>

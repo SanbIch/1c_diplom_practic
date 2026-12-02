@@ -258,6 +258,7 @@
 			<Catalog>ОбразовательныеПрограммы</Catalog>
 			<Catalog>УчебныеПериоды</Catalog>
 			<Catalog>УчебныеГруппы</Catalog>
+			<Catalog>Студенты</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
