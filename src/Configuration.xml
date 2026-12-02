@@ -253,6 +253,7 @@
 			<Subsystem>ЖурналЗанятий</Subsystem>
 			<Subsystem>УчебнаяЧасть</Subsystem>
 			<Subsystem>Организация</Subsystem>
+			<Subsystem>Пропуски</Subsystem>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>
@@ -263,6 +264,8 @@
 			<Catalog>Дисциплины</Catalog>
 			<Catalog>УчебныеКорпуса</Catalog>
 			<Catalog>Аудитории</Catalog>
+			<Catalog>ПричиныПропусков</Catalog>
+			<Catalog>ВидыПодтверждающихДокументов</Catalog>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
