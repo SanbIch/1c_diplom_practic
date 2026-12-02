@@ -4,6 +4,9 @@
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
 	<ChildItems>
 		<InputField name="Дата" id="1">
 			<DataPath>Объект.Date</DataPath>
@@ -19,10 +22,19 @@
 			<DataPath>Объект.Занятие</DataPath>
 			<ContextMenu name="ЗанятиеКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="ЗанятиеРасширеннаяПодсказка" id="9"/>
+			<Events>
+				<Event name="OnChange">ЗанятиеПриИзменении</Event>
+			</Events>
 		</InputField>
+		<Button name="ЗаполнитьСписок" id="10">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ЗаполнитьСписок</CommandName>
+			<ExtendedTooltip name="ЗаполнитьСписокРасширеннаяПодсказка" id="11"/>
+		</Button>
 		<Table name="Студенты" id="12">
 			<Representation>List</Representation>
 			<CommandBarLocation>None</CommandBarLocation>
+			<ChangeRowSet>false</ChangeRowSet>
 			<ChangeRowOrder>false</ChangeRowOrder>
 			<DataPath>Объект.Студенты</DataPath>
 			<RowFilter xsi:nil="true"/>
@@ -56,6 +68,7 @@
 			<ChildItems>
 				<InputField name="СтудентыСтудент" id="16">
 					<DataPath>Объект.Студенты.Студент</DataPath>
+					<ReadOnly>true</ReadOnly>
 					<ContextMenu name="СтудентыСтудентКонтекстноеМеню" id="17"/>
 					<ExtendedTooltip name="СтудентыСтудентРасширеннаяПодсказка" id="18"/>
 				</InputField>
@@ -75,4 +88,15 @@
 			<MainAttribute>true</MainAttribute>
 		</Attribute>
 	</Attributes>
+	<Commands>
+		<Command name="ЗаполнитьСписок" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заполнить список студентов</v8:content>
+				</v8:item>
+			</Title>
+			<Action>ЗаполнитьСписок</Action>
+		</Command>
+	</Commands>
 </Form>
