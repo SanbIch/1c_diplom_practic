@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Аудитории</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УчебныеКорпуса</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Занятие</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтметкиПосещаемости</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

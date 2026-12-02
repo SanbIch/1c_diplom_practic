@@ -267,6 +267,8 @@
 			<Catalog>ПричиныПропусков</Catalog>
 			<Catalog>ВидыПодтверждающихДокументов</Catalog>
 			<Document>Занятие</Document>
+			<Document>ОтметкиПосещаемости</Document>
+			<Enum>СтатусыПосещаемости</Enum>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
