@@ -254,6 +254,7 @@
 			<Subsystem>УчебнаяЧасть</Subsystem>
 			<Subsystem>Организация</Subsystem>
 			<Subsystem>Пропуски</Subsystem>
+			<CommonModule>БлокировкиПосещаемости</CommonModule>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>
