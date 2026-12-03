@@ -268,7 +268,9 @@
 			<Catalog>ВидыПодтверждающихДокументов</Catalog>
 			<Document>Занятие</Document>
 			<Document>ОтметкиПосещаемости</Document>
+			<Document>ПодтверждениеПропуска</Document>
 			<Enum>СтатусыПосещаемости</Enum>
+			<InformationRegister>УважительныеПропуски</InformationRegister>
 			<AccumulationRegister>Посещаемость</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
