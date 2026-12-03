@@ -1,69 +1,69 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Catalog.Аудитории" id="3a617bcc-23bc-56f6-bdb3-f7b67fa56737" configVersion="ed67ce7f72165446b8bbf98c9b25f87b00000000">
+		<Metadata name="Catalog.Аудитории" id="3a617bcc-23bc-56f6-bdb3-f7b67fa56737" configVersion="3413e7c2ed83624fa4624976a9e5aaf400000000">
 			<Metadata name="Catalog.Аудитории.Attribute.Вместимость" id="17810a2b-0196-507b-9d21-442455fa76f3"/>
 			<Metadata name="Catalog.Аудитории.Attribute.УчебныйКорпус" id="b3a06499-07b7-5323-b80d-7f03f9f4015b"/>
 		</Metadata>
-		<Metadata name="Catalog.ВидыПодтверждающихДокументов" id="659b7943-8e1f-543f-9111-47f2db54f29a" configVersion="5870f531b8e81448ad95a46522f7265a00000000"/>
-		<Metadata name="Catalog.Дисциплины" id="04cc2662-61be-54e2-8fce-7b67e10c90d0" configVersion="3ac3917ce828424c8372bdf3e532434d00000000">
+		<Metadata name="Catalog.ВидыПодтверждающихДокументов" id="659b7943-8e1f-543f-9111-47f2db54f29a" configVersion="fb2b5fd12f76ca4aab72c4ad47d156bd00000000"/>
+		<Metadata name="Catalog.Дисциплины" id="04cc2662-61be-54e2-8fce-7b67e10c90d0" configVersion="f4eb4487e4ecfc4da1b3f3e2c78a686600000000">
 			<Metadata name="Catalog.Дисциплины.Attribute.КраткоеНаименование" id="90468622-a9b6-542d-a523-201f42a7160f"/>
 		</Metadata>
-		<Metadata name="Catalog.Должности" id="98c811cf-8669-5181-bf81-7bb7e2b670c5" configVersion="3fbd05c344a2a64c827a2a9033bd2c3800000000"/>
-		<Metadata name="Catalog.ОбразовательныеПрограммы" id="2a969775-f66b-56a7-b41e-8e050db5b614" configVersion="f024ed57e4e22d4b9aa179210e9b7d5100000000">
+		<Metadata name="Catalog.Должности" id="98c811cf-8669-5181-bf81-7bb7e2b670c5" configVersion="31e03c8f003d7f48988e5fdd5754bda700000000"/>
+		<Metadata name="Catalog.ОбразовательныеПрограммы" id="2a969775-f66b-56a7-b41e-8e050db5b614" configVersion="7cb7c6a356c6514581f43aee583da1b200000000">
 			<Metadata name="Catalog.ОбразовательныеПрограммы.Attribute.ШифрПрограммы" id="606d0268-8ad4-5a7d-a71b-d5772a2a7816"/>
 		</Metadata>
-		<Metadata name="Catalog.Подразделения" id="3f436d99-4680-55d7-be32-45cd5f2a0791" configVersion="d2c5b2d31f3f8b41918b29c66bfbbab500000000">
+		<Metadata name="Catalog.Подразделения" id="3f436d99-4680-55d7-be32-45cd5f2a0791" configVersion="7bbd1be2feb5444c900a36f8547b09d000000000">
 			<Metadata name="Catalog.Подразделения.Attribute.КраткоеНаименование" id="117fab45-56a7-5b46-8131-aea329ab1c5f"/>
 		</Metadata>
-		<Metadata name="Catalog.Преподаватели" id="d3ce7625-f497-5fef-8e5d-15bcec352de5" configVersion="a88bb30b5dd3314298a3d4b7491bd3b200000000">
+		<Metadata name="Catalog.Преподаватели" id="d3ce7625-f497-5fef-8e5d-15bcec352de5" configVersion="11d09cb673a0d147a70f5661602755ab00000000">
 			<Metadata name="Catalog.Преподаватели.Attribute.Подразделение" id="195c55e2-66a7-5f9d-a107-be2afa0134c0"/>
 			<Metadata name="Catalog.Преподаватели.Attribute.Должность" id="fcf39e58-06d7-5666-9a95-0a8fbfa4ac90"/>
 		</Metadata>
-		<Metadata name="Catalog.ПричиныПропусков" id="0bcc9a36-0495-5a97-972c-2851122d5dae" configVersion="9b5d623b97d6dd48aa4bf86c1965ee7a00000000">
+		<Metadata name="Catalog.ПричиныПропусков" id="0bcc9a36-0495-5a97-972c-2851122d5dae" configVersion="0de95ce66f3ba545b9c6c844bb1db2c300000000">
 			<Metadata name="Catalog.ПричиныПропусков.Attribute.ТребуетсяПодтверждение" id="2b1a7857-6085-5a58-ab31-5ead004ba562"/>
 		</Metadata>
-		<Metadata name="Catalog.Студенты" id="249eecb2-4631-57b4-a6af-ac3df5e01274" configVersion="6241c7391978da448887038cc8cd1ddf00000000">
+		<Metadata name="Catalog.Студенты" id="249eecb2-4631-57b4-a6af-ac3df5e01274" configVersion="d645e4686191554fab772ebfc3a9ee1100000000">
 			<Metadata name="Catalog.Студенты.Attribute.УчебнаяГруппа" id="1fbcc411-e39b-5e9a-a743-413a37b9af37"/>
 			<Metadata name="Catalog.Студенты.Attribute.НомерСтуденческогоБилета" id="cb5b6ae1-c669-5a0e-ab2e-6c1d15dae97e"/>
 		</Metadata>
-		<Metadata name="Catalog.УчебныеГруппы" id="2600e684-4a2e-51f6-bc6c-3a40f515206e" configVersion="791014ec02a1c047bd69bcd710ed6e4f00000000">
+		<Metadata name="Catalog.УчебныеГруппы" id="2600e684-4a2e-51f6-bc6c-3a40f515206e" configVersion="d7247e7ccc0478438f90857183d7744f00000000">
 			<Metadata name="Catalog.УчебныеГруппы.Attribute.Куратор" id="2130a7c5-9641-539d-befa-10f1c5ebfcfb"/>
 			<Metadata name="Catalog.УчебныеГруппы.Attribute.Подразделение" id="bdb7c340-cd0e-56f1-801d-9d311ee67a52"/>
 			<Metadata name="Catalog.УчебныеГруппы.Attribute.ОбразовательнаяПрограмма" id="ee2fef8d-c07a-5749-8cb8-7691dd6d25b4"/>
 			<Metadata name="Catalog.УчебныеГруппы.Attribute.ГодНабора" id="ff4db019-e463-5a2e-89b3-28ecb622e5cd"/>
 		</Metadata>
-		<Metadata name="Catalog.УчебныеКорпуса" id="65136060-f389-596f-806a-b4fe91817724" configVersion="cba1eb4a03cfe848aa9a776ba2036bd900000000">
+		<Metadata name="Catalog.УчебныеКорпуса" id="65136060-f389-596f-806a-b4fe91817724" configVersion="a2b1fb6fcd835c4aa02abc422a6fa87f00000000">
 			<Metadata name="Catalog.УчебныеКорпуса.Attribute.Адрес" id="b47d2a4f-1c4b-5638-868f-3cac1ab86866"/>
 		</Metadata>
-		<Metadata name="Catalog.УчебныеПериоды" id="bfc6b0c8-b8b3-540a-809e-f1889139ba18" configVersion="17a7df86cda4174c80e7882d912b929c00000000">
+		<Metadata name="Catalog.УчебныеПериоды" id="bfc6b0c8-b8b3-540a-809e-f1889139ba18" configVersion="dc7d8069d0af5c44ab5b5bb84ea2c1cd00000000">
 			<Metadata name="Catalog.УчебныеПериоды.Attribute.НачалоПериода" id="d8c5375d-48af-5e6e-9bf0-13993d1be900"/>
 			<Metadata name="Catalog.УчебныеПериоды.Attribute.ОкончаниеПериода" id="fdc31a25-1eab-5440-886e-8d466a7b104f"/>
 		</Metadata>
-		<Metadata name="Configuration.ШишкинАА_70191819" id="3c571c76-ce59-4ee3-9c59-3db447da88b3" configVersion="1cbbd375a5f46f4fac00f80886b472ca00000000"/>
-		<Metadata name="Document.Занятие" id="c32d2ab5-dc51-54ef-841d-4eabfa62be01" configVersion="c436744127be0d4ea6a964986fef9b5100000000">
+		<Metadata name="Configuration.ШишкинАА_70191819" id="3c571c76-ce59-4ee3-9c59-3db447da88b3" configVersion="42ca9cea4a0cae46ae861d38a51b99e400000000"/>
+		<Metadata name="Document.Занятие" id="c32d2ab5-dc51-54ef-841d-4eabfa62be01" configVersion="4f565313ef1afe4e8cc9275e48211ff000000000">
 			<Metadata name="Document.Занятие.Attribute.Преподаватель" id="64748e1e-7abf-5ee9-8618-4a90520627c8"/>
 			<Metadata name="Document.Занятие.Attribute.УчебнаяГруппа" id="93f3a2dc-371e-5030-825b-de0f313a98ee"/>
 			<Metadata name="Document.Занятие.Attribute.Дисциплина" id="bbc3b437-6aea-52b7-92ef-ffc8d3dbf18c"/>
 		</Metadata>
-		<Metadata name="Document.ОтметкиПосещаемости" id="2392aa25-9527-51bd-9aa1-e390506f6622" configVersion="76b2054d96e05342a5a5f96bab47f4e800000000">
+		<Metadata name="Document.ОтметкиПосещаемости" id="2392aa25-9527-51bd-9aa1-e390506f6622" configVersion="580aff91e04e404db43e94a07db9b19e00000000">
 			<Metadata name="Document.ОтметкиПосещаемости.Attribute.Занятие" id="29a1a155-4d0b-5ea4-9a15-fa1e9ef0adad"/>
 			<Metadata name="Document.ОтметкиПосещаемости.TabularSection.Студенты.Attribute.Студент" id="4921db58-44fa-5bd0-afbf-944bf3665bd9"/>
 			<Metadata name="Document.ОтметкиПосещаемости.TabularSection.Студенты" id="742336b0-9009-5e3b-bdeb-51089d8b9a33"/>
 			<Metadata name="Document.ОтметкиПосещаемости.TabularSection.Студенты.Attribute.Статус" id="cd8ba2dc-080f-5839-893d-cd7e36a0b274"/>
 		</Metadata>
-		<Metadata name="Document.ОтметкиПосещаемости.Form.ФормаДокумента" id="73f95428-aaf1-5b55-a0e7-f53919d2c9e4" configVersion="c8073a181cf88b4abdbf82cb7e00abaa00000000"/>
-		<Metadata name="Document.ОтметкиПосещаемости.Form.ФормаДокумента.Form" id="73f95428-aaf1-5b55-a0e7-f53919d2c9e4.0" configVersion="e09465c825829d44b89f542c76b5ab7200000000"/>
-		<Metadata name="Document.ОтметкиПосещаемости.ObjectModule" id="2392aa25-9527-51bd-9aa1-e390506f6622.0" configVersion="1df5481d8f676c45acc3af3950aae3e100000000"/>
-		<Metadata name="Enum.СтатусыПосещаемости" id="9d1c9241-6953-5369-8dd0-c1aa2b7b4fbd" configVersion="1a91980e3e233a4d96b0fe6126eca14600000000">
+		<Metadata name="Document.ОтметкиПосещаемости.Form.ФормаДокумента" id="73f95428-aaf1-5b55-a0e7-f53919d2c9e4" configVersion="cd1e0dc4df72d842932a1cadc63a9dfa00000000"/>
+		<Metadata name="Document.ОтметкиПосещаемости.Form.ФормаДокумента.Form" id="73f95428-aaf1-5b55-a0e7-f53919d2c9e4.0" configVersion="0516781bc53993429c9f30882e4fbc9c00000000"/>
+		<Metadata name="Document.ОтметкиПосещаемости.ObjectModule" id="2392aa25-9527-51bd-9aa1-e390506f6622.0" configVersion="8b25eb8a04d91747af9071fc23b4b80700000000"/>
+		<Metadata name="Enum.СтатусыПосещаемости" id="9d1c9241-6953-5369-8dd0-c1aa2b7b4fbd" configVersion="2a613b3e28939944b104b4fcefb5854000000000">
 			<Metadata name="Enum.СтатусыПосещаемости.EnumValue.Опоздал" id="154a1326-e5ba-52be-91c6-88f1f5655e49"/>
 			<Metadata name="Enum.СтатусыПосещаемости.EnumValue.Отсутствовал" id="5e81b255-7ec1-511f-aef0-7d2d00da93e7"/>
 			<Metadata name="Enum.СтатусыПосещаемости.EnumValue.Присутствовал" id="7e582779-4c11-58e8-adf8-e23f4cb6a07c"/>
 		</Metadata>
-		<Metadata name="Language.Русский" id="9b996aa8-b6db-4967-9339-f647822b5a07" configVersion="c10796881c676a4e85daec02ae9d5e2d00000000"/>
-		<Metadata name="Subsystem.ЖурналЗанятий" id="26b9deeb-2465-5498-b67d-ff2bcb816477" configVersion="0e8de0dbd40ba346ad48d1e91b324aa100000000"/>
-		<Metadata name="Subsystem.Организация" id="b7cfc566-cff1-5795-b6ab-4956456ffa9b" configVersion="dc027478bfa4ae4e80f30db5a05863a200000000"/>
-		<Metadata name="Subsystem.Пропуски" id="8a5f5900-2f59-5604-956b-1b4bdd582a67" configVersion="a94163b9930b26479226798555bce44600000000"/>
-		<Metadata name="Subsystem.УчебнаяЧасть" id="e3de520d-0ba8-5c6a-a51c-d3fdfd109a1c" configVersion="0eb7892f4d222c4fb3cb71a5bb2ffe7200000000"/>
+		<Metadata name="Language.Русский" id="9b996aa8-b6db-4967-9339-f647822b5a07" configVersion="41b0931c3f9a254d9b8d2204b192732d00000000"/>
+		<Metadata name="Subsystem.ЖурналЗанятий" id="26b9deeb-2465-5498-b67d-ff2bcb816477" configVersion="1c47e5a430383c448bc9d262119ddd4900000000"/>
+		<Metadata name="Subsystem.Организация" id="b7cfc566-cff1-5795-b6ab-4956456ffa9b" configVersion="6827aec9db03314cb54adff58ff9c9e300000000"/>
+		<Metadata name="Subsystem.Пропуски" id="8a5f5900-2f59-5604-956b-1b4bdd582a67" configVersion="50ddacf8b1459247bfcbb6373260871700000000"/>
+		<Metadata name="Subsystem.УчебнаяЧасть" id="e3de520d-0ba8-5c6a-a51c-d3fdfd109a1c" configVersion="8bdc8faeb177ef4abba2f7905cb5f28b00000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
