@@ -269,6 +269,7 @@
 			<Document>Занятие</Document>
 			<Document>ОтметкиПосещаемости</Document>
 			<Enum>СтатусыПосещаемости</Enum>
+			<AccumulationRegister>Посещаемость</AccumulationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
