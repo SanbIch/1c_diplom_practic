@@ -21,6 +21,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПодтверждениеПропуска</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УважительныеПропуски</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.РеестрУважительныхПропусков</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.СтудентыСНеуважительнымиПропусками</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

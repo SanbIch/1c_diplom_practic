@@ -275,6 +275,7 @@
 			<Report>ПосещаемостьПоСтудентам</Report>
 			<Report>РеестрУважительныхПропусков</Report>
 			<Report>ЗанятияБезОтметок</Report>
+			<Report>СтудентыСНеуважительнымиПропусками</Report>
 			<InformationRegister>УважительныеПропуски</InformationRegister>
 			<AccumulationRegister>Посещаемость</AccumulationRegister>
 		</ChildObjects>
