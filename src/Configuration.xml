@@ -256,6 +256,7 @@
 			<Subsystem>Пропуски</Subsystem>
 			<Role>Администратор</Role>
 			<Role>Преподаватель</Role>
+			<Role>СотрудникУчебнойЧасти</Role>
 			<CommonModule>БлокировкиПосещаемости</CommonModule>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
