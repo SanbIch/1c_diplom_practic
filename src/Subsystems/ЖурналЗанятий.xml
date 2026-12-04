@@ -23,6 +23,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Занятие</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтметкиПосещаемости</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СводкаПосещаемости</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Report.ПосещаемостьПоСтудентам</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
