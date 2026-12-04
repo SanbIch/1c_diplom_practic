@@ -273,6 +273,7 @@
 			<Enum>СтатусыПосещаемости</Enum>
 			<Report>СводкаПосещаемости</Report>
 			<Report>ПосещаемостьПоСтудентам</Report>
+			<Report>РеестрУважительныхПропусков</Report>
 			<InformationRegister>УважительныеПропуски</InformationRegister>
 			<AccumulationRegister>Посещаемость</AccumulationRegister>
 		</ChildObjects>
