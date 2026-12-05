@@ -165,6 +165,17 @@
 		</right>
 	</object>
 	<object>
+		<name>BusinessProcess.ЗаполнениеЖурналаПоЗанятию.Attribute.Исполнитель</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.УчебныеКорпуса</name>
 		<right>
 			<name>Read</name>
@@ -335,6 +346,37 @@
 		</right>
 		<right>
 			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>BusinessProcess.ЗаполнениеЖурналаПоЗанятию</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InteractiveInsert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Start</name>
 			<value>true</value>
 		</right>
 	</object>
