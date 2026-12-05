@@ -36,6 +36,16 @@
 			<ContextMenu name="ОбоснованиеОтказаКонтекстноеМеню" id="10"/>
 			<ExtendedTooltip name="ОбоснованиеОтказаРасширеннаяПодсказка" id="18"/>
 		</InputField>
+		<Button name="СоздатьПодтверждение" id="11">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.СоздатьПодтверждение</CommandName>
+			<ExtendedTooltip name="СоздатьПодтверждениеРасширеннаяПодсказка" id="19"/>
+		</Button>
+		<Button name="Подтвердить" id="12">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Подтвердить</CommandName>
+			<ExtendedTooltip name="ПодтвердитьРасширеннаяПодсказка" id="20"/>
+		</Button>
 		<Button name="Отказать" id="13">
 			<Type>UsualButton</Type>
 			<CommandName>Form.Command.Отказать</CommandName>
@@ -73,6 +83,24 @@
 		</Attribute>
 	</Attributes>
 	<Commands>
+		<Command name="СоздатьПодтверждение" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Создать подтверждение</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьПодтверждение</Action>
+		</Command>
+		<Command name="Подтвердить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Признать уважительным</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Подтвердить</Action>
+		</Command>
 		<Command name="Отказать" id="3">
 			<Title>
 				<v8:item>
