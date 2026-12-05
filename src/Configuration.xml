@@ -254,6 +254,7 @@
 			<Subsystem>УчебнаяЧасть</Subsystem>
 			<Subsystem>Организация</Subsystem>
 			<Subsystem>Пропуски</Subsystem>
+			<SessionParameter>ИдентификаторИсполнителяЖурнала</SessionParameter>
 			<Role>Администратор</Role>
 			<Role>Преподаватель</Role>
 			<Role>СотрудникУчебнойЧасти</Role>

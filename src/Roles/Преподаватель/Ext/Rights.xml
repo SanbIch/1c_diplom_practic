@@ -19,6 +19,35 @@
 		</right>
 	</object>
 	<object>
+		<name>Task.ЗаполнениеЖурналаПреподавателем</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ЗаполнениеЖурналаПреподавателем ГДЕ ЗаполнениеЖурналаПреподавателем.Исполнитель = &amp;ИдентификаторИсполнителяЖурнала</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ЗаполнениеЖурналаПреподавателем ГДЕ ЗаполнениеЖурналаПреподавателем.Исполнитель = &amp;ИдентификаторИсполнителяЖурнала</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Execute</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПричиныПропусков</name>
 		<right>
 			<name>Read</name>
@@ -250,6 +279,34 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>BusinessProcess.ЗаполнениеЖурналаПоЗанятию</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ЗаполнениеЖурналаПоЗанятию ГДЕ ЗаполнениеЖурналаПоЗанятию.Исполнитель = &amp;ИдентификаторИсполнителяЖурнала</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>ЗаполнениеЖурналаПоЗанятию ГДЕ ЗаполнениеЖурналаПоЗанятию.Исполнитель = &amp;ИдентификаторИсполнителяЖурнала</condition>
+			</restrictionByCondition>
+		</right>
+	</object>
+	<object>
+		<name>Task.ЗаполнениеЖурналаПреподавателем.Attribute.Исполнитель</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>

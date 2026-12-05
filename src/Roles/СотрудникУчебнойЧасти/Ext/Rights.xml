@@ -19,6 +19,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Task.ЗаполнениеЖурналаПреподавателем</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПричиныПропусков</name>
 		<right>
 			<name>Read</name>
