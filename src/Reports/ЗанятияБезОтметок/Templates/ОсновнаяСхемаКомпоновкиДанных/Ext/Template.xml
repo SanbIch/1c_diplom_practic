@@ -23,14 +23,15 @@
 			</appearance>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>НомерЗанятия</dataPath>
-			<field>НомерЗанятия</field>
+			<dataPath>Занятие</dataPath>
+			<field>Занятие</field>
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
 					<v8:content>№ занятия</v8:content>
 				</v8:item>
 			</title>
+			<presentationExpression>Занятие.Номер</presentationExpression>
 		</field>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>УчебнаяГруппа</dataPath>
@@ -65,7 +66,7 @@
 		<dataSource>ЛокальнаяБаза</dataSource>
 		<query>ВЫБРАТЬ
     Занятия.Дата КАК ДатаЗанятия,
-    Занятия.Номер КАК НомерЗанятия,
+    Занятия.Ссылка КАК Занятие,
     Занятия.УчебнаяГруппа КАК УчебнаяГруппа,
     Занятия.Дисциплина КАК Дисциплина,
     Занятия.Преподаватель КАК Преподаватель
@@ -141,7 +142,7 @@
 					<dcsset:field>ДатаЗанятия</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>НомерЗанятия</dcsset:field>
+					<dcsset:field>Занятие</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
 					<dcsset:field>УчебнаяГруппа</dcsset:field>
@@ -214,7 +215,7 @@
 						<dcsset:orderType>Asc</dcsset:orderType>
 					</dcsset:item>
 					<dcsset:item xsi:type="dcsset:OrderItemField">
-						<dcsset:field>НомерЗанятия</dcsset:field>
+						<dcsset:field>Занятие</dcsset:field>
 						<dcsset:orderType>Asc</dcsset:orderType>
 					</dcsset:item>
 				</dcsset:order>
