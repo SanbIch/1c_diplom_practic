@@ -261,6 +261,29 @@
 		</right>
 	</object>
 	<object>
+		<name>Task.РассмотрениеПропускаУчебнойЧастью</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Execute</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РеестрУважительныхПропусков</name>
 		<right>
 			<name>Use</name>
@@ -375,6 +398,21 @@
 		<name>InformationRegister.УважительныеПропуски</name>
 		<right>
 			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>BusinessProcess.РассмотрениеПропуска</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
 			<value>true</value>
 		</right>
 		<right>

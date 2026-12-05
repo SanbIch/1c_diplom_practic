@@ -22,6 +22,8 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.УважительныеПропуски</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.РеестрУважительныхПропусков</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СтудентыСНеуважительнымиПропусками</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.РассмотрениеПропуска</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Task.РассмотрениеПропускаУчебнойЧастью</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
