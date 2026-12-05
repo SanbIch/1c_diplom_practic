@@ -24,6 +24,11 @@
 			<CommandName>Form.Command.ОткрытьОтметки</CommandName>
 			<ExtendedTooltip name="ОткрытьОтметкиРасширеннаяПодсказка" id="9"/>
 		</Button>
+		<Button name="Завершить" id="6">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.Завершить</CommandName>
+			<ExtendedTooltip name="ЗавершитьРасширеннаяПодсказка" id="10"/>
+		</Button>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
@@ -53,6 +58,15 @@
 				</v8:item>
 			</Title>
 			<Action>ОткрытьОтметки</Action>
+		</Command>
+		<Command name="Завершить" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Завершить задачу</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Завершить</Action>
 		</Command>
 	</Commands>
 </Form>
