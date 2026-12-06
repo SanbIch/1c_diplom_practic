@@ -260,6 +260,7 @@
 			<Role>СотрудникУчебнойЧасти</Role>
 			<CommonModule>БлокировкиПосещаемости</CommonModule>
 			<CommonModule>АдресацияЗадачЖурнала</CommonModule>
+			<CommonModule>УчетКонтингента</CommonModule>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>
@@ -275,6 +276,7 @@
 			<Document>Занятие</Document>
 			<Document>ОтметкиПосещаемости</Document>
 			<Document>ПодтверждениеПропуска</Document>
+			<Document>ЗачислениеСтудента</Document>
 			<Enum>СтатусыПосещаемости</Enum>
 			<Report>СводкаПосещаемости</Report>
 			<Report>ПосещаемостьПоСтудентам</Report>
@@ -282,6 +284,7 @@
 			<Report>ЗанятияБезОтметок</Report>
 			<Report>СтудентыСНеуважительнымиПропусками</Report>
 			<InformationRegister>УважительныеПропуски</InformationRegister>
+			<InformationRegister>КонтингентСтудентов</InformationRegister>
 			<AccumulationRegister>Посещаемость</AccumulationRegister>
 			<BusinessProcess>РассмотрениеПропуска</BusinessProcess>
 			<BusinessProcess>ЗаполнениеЖурналаПоЗанятию</BusinessProcess>
