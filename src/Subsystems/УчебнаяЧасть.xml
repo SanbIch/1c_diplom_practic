@@ -22,6 +22,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УчебныеПериоды</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗачислениеСтудента</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.КонтингентСтудентов</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.ПереводСтудента</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
