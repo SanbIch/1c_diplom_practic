@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>false</Autofill>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<InputField name="ГруппаОтбора" id="1">
+			<DataPath>ГруппаОтбора</DataPath>
+			<ContextMenu name="ГруппаОтбораКонтекстноеМеню" id="9"/>
+			<ExtendedTooltip name="ГруппаОтбораРасширеннаяПодсказка" id="10"/>
+			<Events>
+				<Event name="OnChange">ГруппаОтбораПриИзменении</Event>
+			</Events>
+		</InputField>
+		<Table name="Список" id="2">
+			<Representation>List</Representation>
+			<DataPath>Список</DataPath>
+			<AutoRefresh>false</AutoRefresh>
+			<AutoRefreshPeriod>60</AutoRefreshPeriod>
+			<Period>
+				<v8:variant xsi:type="v8:StandardPeriodVariant">Custom</v8:variant>
+				<v8:startDate>0001-01-01T00:00:00</v8:startDate>
+				<v8:endDate>0001-01-01T00:00:00</v8:endDate>
+			</Period>
+			<ChoiceFoldersAndItems>Items</ChoiceFoldersAndItems>
+			<RestoreCurrentRow>false</RestoreCurrentRow>
+			<TopLevelParent xsi:nil="true"/>
+			<ShowRoot>true</ShowRoot>
+			<AllowRootChoice>false</AllowRootChoice>
+			<UpdateOnDataChange>Auto</UpdateOnDataChange>
+			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
+			<ContextMenu name="СписокКонтекстноеМеню" id="3"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="4"/>
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="11"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="12">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="13"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="14"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="15">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="16"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="17"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="СписокУправлениеПоиском" id="18">
+				<AdditionSource>
+					<Item>Список</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="19"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="20"/>
+			</SearchControlAddition>
+			<Events>
+				<Event name="OnGetDataAtServer">СписокПриПолученииДанныхНаСервере</Event>
+			</Events>
+			<ChildItems>
+				<LabelField name="Наименование" id="5">
+					<DataPath>Список.Наименование</DataPath>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="22"/>
+				</LabelField>
+				<LabelField name="Код" id="6">
+					<DataPath>Список.Код</DataPath>
+					<ContextMenu name="КодКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="24"/>
+				</LabelField>
+				<LabelField name="НомерСтуденческогоБилета" id="7">
+					<DataPath>Список.НомерСтуденческогоБилета</DataPath>
+					<ContextMenu name="НомерСтуденческогоБилетаКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="НомерСтуденческогоБилетаРасширеннаяПодсказка" id="26"/>
+				</LabelField>
+				<LabelField name="ТекущаяУчебнаяГруппа" id="8">
+					<DataPath>Список.ТекущаяУчебнаяГруппа</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Текущая учебная группа</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ТекущаяУчебнаяГруппаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТекущаяУчебнаяГруппаРасширеннаяПодсказка" id="28"/>
+				</LabelField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Список" id="1">
+			<Type>
+				<v8:Type>cfg:DynamicList</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<Settings xsi:type="DynamicList">
+				<ManualQuery>true</ManualQuery>
+				<DynamicDataRead>true</DynamicDataRead>
+				<QueryText>ВЫБРАТЬ
+	Студенты.Ссылка КАК Ссылка,
+	Студенты.Код КАК Код,
+	Студенты.Наименование КАК Наименование,
+	Студенты.ПометкаУдаления КАК ПометкаУдаления,
+	Студенты.НомерСтуденческогоБилета КАК НомерСтуденческогоБилета,
+	ЗНАЧЕНИЕ(Справочник.УчебныеГруппы.ПустаяСсылка) КАК ТекущаяУчебнаяГруппа
+ИЗ Справочник.Студенты КАК Студенты
+	ЛЕВОЕ СОЕДИНЕНИЕ РегистрСведений.КонтингентСтудентов.СрезПоследних(&amp;НаДату, ) КАК Контингент
+	ПО Контингент.Студент = Студенты.Ссылка
+ГДЕ
+	(&amp;ГруппаОтбора = ЗНАЧЕНИЕ(Справочник.УчебныеГруппы.ПустаяСсылка)
+	ИЛИ ЕСТЬNULL(Контингент.УчебнаяГруппа, Студенты.ИсходнаяУчебнаяГруппа) = &amp;ГруппаОтбора)</QueryText>
+				<Field xsi:type="dcssch:DataSetFieldField">
+					<dcssch:dataPath>ТекущаяУчебнаяГруппа</dcssch:dataPath>
+					<dcssch:field>ТекущаяУчебнаяГруппа</dcssch:field>
+					<dcssch:useRestriction>
+						<dcssch:condition>true</dcssch:condition>
+						<dcssch:group>true</dcssch:group>
+						<dcssch:order>true</dcssch:order>
+					</dcssch:useRestriction>
+				</Field>
+				<MainTable>Catalog.Студенты</MainTable>
+				<ListSettings/>
+			</Settings>
+		</Attribute>
+		<Attribute name="ГруппаОтбора" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отбор по текущей группе</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.УчебныеГруппы</v8:Type>
+			</Type>
+		</Attribute>
+	</Attributes>
+</Form>
