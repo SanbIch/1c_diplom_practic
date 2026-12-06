@@ -278,6 +278,7 @@
 			<Document>ПодтверждениеПропуска</Document>
 			<Document>ЗачислениеСтудента</Document>
 			<Document>ПереводСтудента</Document>
+			<Document>ОтчислениеСтудента</Document>
 			<Enum>СтатусыПосещаемости</Enum>
 			<Report>СводкаПосещаемости</Report>
 			<Report>ПосещаемостьПоСтудентам</Report>
