@@ -260,6 +260,13 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.КонтингентСтудентов</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ПодтверждениеПропуска</name>
 		<right>
 			<name>Read</name>
