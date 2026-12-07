@@ -16,18 +16,19 @@
 			<Synonym>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Численность групп</v8:content>
+					<v8:content>Контроль пропусков</v8:content>
 				</v8:item>
 			</Synonym>
 			<Comment/>
 			<UseStandardCommands>true</UseStandardCommands>
-			<DefaultForm>DataProcessor.КонтрольПропусков.Form.Численность</DefaultForm>
+			<DefaultForm>DataProcessor.КонтрольПропусков.Form.Форма</DefaultForm>
 			<AuxiliaryForm/>
 			<IncludeHelpInContents>false</IncludeHelpInContents>
 			<ExtendedPresentation/>
 			<Explanation/>
 		</Properties>
 		<ChildObjects>
+			<Form>Форма</Form>
 			<Form>Численность</Form>
 		</ChildObjects>
 	</DataProcessor>

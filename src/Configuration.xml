@@ -262,6 +262,8 @@
 			<CommonModule>АдресацияЗадачЖурнала</CommonModule>
 			<CommonModule>УчетКонтингента</CommonModule>
 			<CommonModule>ИзмененияЗанятий</CommonModule>
+			<Constant>ПорогНеуважительныхПропусков</Constant>
+			<Constant>ПериодКонтроляПропусковВДнях</Constant>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>

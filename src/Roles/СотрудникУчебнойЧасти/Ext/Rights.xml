@@ -551,6 +551,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Constant.ПериодКонтроляПропусковВДнях</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РеестрУважительныхПропусков</name>
 		<right>
 			<name>Use</name>
@@ -686,6 +693,13 @@
 	</object>
 	<object>
 		<name>AccumulationRegister.ЗанятияСЗаполненнымЖурналом</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Constant.ПорогНеуважительныхПропусков</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
