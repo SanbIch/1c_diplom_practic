@@ -292,6 +292,7 @@
 			<InformationRegister>УважительныеПропуски</InformationRegister>
 			<InformationRegister>КонтингентСтудентов</InformationRegister>
 			<AccumulationRegister>Посещаемость</AccumulationRegister>
+			<AccumulationRegister>ЧисленностьГрупп</AccumulationRegister>
 			<AccumulationRegister>ЗанятияСЗаполненнымЖурналом</AccumulationRegister>
 			<BusinessProcess>РассмотрениеПропуска</BusinessProcess>
 			<BusinessProcess>ЗаполнениеЖурналаПоЗанятию</BusinessProcess>
