@@ -100,6 +100,17 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.КонтрольПропусков</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ОтметкиПосещаемости</name>
 		<right>
 			<name>Read</name>

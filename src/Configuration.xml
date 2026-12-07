@@ -289,6 +289,7 @@
 			<Report>РеестрУважительныхПропусков</Report>
 			<Report>ЗанятияБезОтметок</Report>
 			<Report>СтудентыСНеуважительнымиПропусками</Report>
+			<DataProcessor>КонтрольПропусков</DataProcessor>
 			<InformationRegister>УважительныеПропуски</InformationRegister>
 			<InformationRegister>КонтингентСтудентов</InformationRegister>
 			<AccumulationRegister>Посещаемость</AccumulationRegister>
