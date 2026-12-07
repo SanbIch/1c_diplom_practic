@@ -261,6 +261,7 @@
 			<CommonModule>БлокировкиПосещаемости</CommonModule>
 			<CommonModule>АдресацияЗадачЖурнала</CommonModule>
 			<CommonModule>УчетКонтингента</CommonModule>
+			<CommonModule>ИзмененияЗанятий</CommonModule>
 			<Catalog>Подразделения</Catalog>
 			<Catalog>Должности</Catalog>
 			<Catalog>Преподаватели</Catalog>
@@ -279,6 +280,7 @@
 			<Document>ЗачислениеСтудента</Document>
 			<Document>ПереводСтудента</Document>
 			<Document>ОтчислениеСтудента</Document>
+			<Document>ПереносЗанятия</Document>
 			<Enum>СтатусыПосещаемости</Enum>
 			<Report>СводкаПосещаемости</Report>
 			<Report>ПосещаемостьПоСтудентам</Report>
