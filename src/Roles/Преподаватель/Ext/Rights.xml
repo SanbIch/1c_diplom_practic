@@ -377,6 +377,13 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.ЗанятияСЗаполненнымЖурналом</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.Преподаватели</name>
 		<right>
 			<name>Read</name>

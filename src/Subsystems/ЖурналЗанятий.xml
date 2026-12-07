@@ -31,6 +31,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПереносЗанятия</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтменаЗанятия</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаменаПреподавателя</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ЗанятияСЗаполненнымЖурналом</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
