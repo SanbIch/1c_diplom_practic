@@ -48,6 +48,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ЗаменаПреподавателя</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПричиныПропусков</name>
 		<right>
 			<name>Read</name>
