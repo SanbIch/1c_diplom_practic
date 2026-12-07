@@ -285,7 +285,10 @@
 			<Document>ПереносЗанятия</Document>
 			<Document>ОтменаЗанятия</Document>
 			<Document>ЗаменаПреподавателя</Document>
+			<Document>УведомлениеОПропусках</Document>
 			<Enum>СтатусыПосещаемости</Enum>
+			<Enum>КаналыУведомления</Enum>
+			<Enum>РезультатыУведомления</Enum>
 			<Report>СводкаПосещаемости</Report>
 			<Report>ПосещаемостьПоСтудентам</Report>
 			<Report>РеестрУважительныхПропусков</Report>

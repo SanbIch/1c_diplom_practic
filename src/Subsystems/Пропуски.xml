@@ -25,6 +25,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">BusinessProcess.РассмотрениеПропуска</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Task.РассмотрениеПропускаУчебнойЧастью</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.КонтрольПропусков</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Document.УведомлениеОПропусках</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

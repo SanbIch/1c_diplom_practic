@@ -16,6 +16,11 @@
 					<CommandName>Form.Command.Обновить</CommandName>
 					<ExtendedTooltip name="ОбновитьРасширеннаяПодсказка" id="26"/>
 				</Button>
+				<Button name="СоздатьУведомление" id="3">
+					<Type>CommandBarButton</Type>
+					<CommandName>Form.Command.СоздатьУведомление</CommandName>
+					<ExtendedTooltip name="СоздатьУведомлениеРасширеннаяПодсказка" id="27"/>
+				</Button>
 				<Button name="ОткрытьЧисленность" id="4">
 					<Type>CommandBarButton</Type>
 					<CommandName>Form.Command.ОткрытьЧисленность</CommandName>
@@ -199,6 +204,15 @@
 				</v8:item>
 			</Title>
 			<Action>Обновить</Action>
+		</Command>
+		<Command name="СоздатьУведомление" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Оформить уведомление</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СоздатьУведомление</Action>
 		</Command>
 		<Command name="ОткрытьЧисленность" id="3">
 			<Title>
