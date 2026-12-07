@@ -274,6 +274,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.Занятие.Attribute.Отменено</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.Должности</name>
 		<right>
 			<name>Read</name>

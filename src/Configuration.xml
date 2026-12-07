@@ -281,6 +281,7 @@
 			<Document>ПереводСтудента</Document>
 			<Document>ОтчислениеСтудента</Document>
 			<Document>ПереносЗанятия</Document>
+			<Document>ОтменаЗанятия</Document>
 			<Enum>СтатусыПосещаемости</Enum>
 			<Report>СводкаПосещаемости</Report>
 			<Report>ПосещаемостьПоСтудентам</Report>
