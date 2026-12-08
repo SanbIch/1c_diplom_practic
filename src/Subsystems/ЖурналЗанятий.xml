@@ -16,12 +16,14 @@
 			<Explanation/>
 			<Picture/>
 			<Content>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Дисциплины</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Преподаватели</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Аудитории</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УчебныеКорпуса</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.Занятие</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтметкиПосещаемости</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Дисциплины</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Преподаватели</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыЗанятий</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.Аудитории</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.УчебныеКорпуса</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВременныеСлоты</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.СводкаПосещаемости</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ПосещаемостьПоСтудентам</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Report.ЗанятияБезОтметок</xr:Item>
@@ -32,8 +34,6 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтменаЗанятия</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ЗаменаПреподавателя</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ЗанятияСЗаполненнымЖурналом</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВидыЗанятий</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ВременныеСлоты</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>
