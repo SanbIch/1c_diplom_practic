@@ -71,12 +71,6 @@
 				</LabelField>
 				<LabelField name="РезультатКоличествоСтудентов" id="23">
 					<DataPath>Результат.КоличествоСтудентов</DataPath>
-					<Format>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>ЧН=0</v8:content>
-						</v8:item>
-					</Format>
 					<ContextMenu name="РезультатКоличествоСтудентовКонтекстноеМеню" id="41"/>
 					<ExtendedTooltip name="РезультатКоличествоСтудентовРасширеннаяПодсказка" id="42"/>
 				</LabelField>

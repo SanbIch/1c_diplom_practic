@@ -250,35 +250,35 @@
 		</Properties>
 		<ChildObjects>
 			<Language>Русский</Language>
-			<Subsystem>ЖурналЗанятий</Subsystem>
 			<Subsystem>УчебнаяЧасть</Subsystem>
-			<Subsystem>Организация</Subsystem>
+			<Subsystem>ЖурналЗанятий</Subsystem>
 			<Subsystem>Пропуски</Subsystem>
+			<Subsystem>Организация</Subsystem>
 			<SessionParameter>ИдентификаторИсполнителяЖурнала</SessionParameter>
 			<Role>Администратор</Role>
 			<Role>Преподаватель</Role>
 			<Role>СотрудникУчебнойЧасти</Role>
-			<CommonModule>БлокировкиПосещаемости</CommonModule>
-			<CommonModule>АдресацияЗадачЖурнала</CommonModule>
-			<CommonModule>УчетКонтингента</CommonModule>
 			<CommonModule>ИзмененияЗанятий</CommonModule>
+			<CommonModule>УчетКонтингента</CommonModule>
+			<CommonModule>АдресацияЗадачЖурнала</CommonModule>
+			<CommonModule>БлокировкиПосещаемости</CommonModule>
 			<Constant>ПорогНеуважительныхПропусков</Constant>
 			<Constant>ПериодКонтроляПропусковВДнях</Constant>
-			<Catalog>Подразделения</Catalog>
-			<Catalog>Должности</Catalog>
-			<Catalog>Преподаватели</Catalog>
-			<Catalog>ОбразовательныеПрограммы</Catalog>
-			<Catalog>УчебныеПериоды</Catalog>
 			<Catalog>УчебныеГруппы</Catalog>
 			<Catalog>Студенты</Catalog>
+			<Catalog>ОбразовательныеПрограммы</Catalog>
+			<Catalog>УчебныеПериоды</Catalog>
+			<Catalog>ОснованияОтчисления</Catalog>
 			<Catalog>Дисциплины</Catalog>
-			<Catalog>УчебныеКорпуса</Catalog>
+			<Catalog>Преподаватели</Catalog>
+			<Catalog>ВидыЗанятий</Catalog>
 			<Catalog>Аудитории</Catalog>
+			<Catalog>УчебныеКорпуса</Catalog>
+			<Catalog>ВременныеСлоты</Catalog>
 			<Catalog>ПричиныПропусков</Catalog>
 			<Catalog>ВидыПодтверждающихДокументов</Catalog>
-			<Catalog>ВидыЗанятий</Catalog>
-			<Catalog>ВременныеСлоты</Catalog>
-			<Catalog>ОснованияОтчисления</Catalog>
+			<Catalog>Подразделения</Catalog>
+			<Catalog>Должности</Catalog>
 			<Document>Занятие</Document>
 			<Document>ОтметкиПосещаемости</Document>
 			<Document>ПодтверждениеПропуска</Document>
