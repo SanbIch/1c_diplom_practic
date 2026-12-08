@@ -43,6 +43,11 @@
 				<Event name="OnChange">ВременнойСлотПриИзменении</Event>
 			</Events>
 		</InputField>
+		<InputField name="Аудитория" id="25">
+			<DataPath>Объект.Аудитория</DataPath>
+			<ContextMenu name="АудиторияКонтекстноеМеню" id="26"/>
+			<ExtendedTooltip name="АудиторияРасширеннаяПодсказка" id="27"/>
+		</InputField>
 		<CheckBoxField name="Отменено" id="8">
 			<DataPath>Объект.Отменено</DataPath>
 			<ReadOnly>true</ReadOnly>
