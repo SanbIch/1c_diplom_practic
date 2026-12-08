@@ -276,6 +276,8 @@
 			<Catalog>Аудитории</Catalog>
 			<Catalog>ПричиныПропусков</Catalog>
 			<Catalog>ВидыПодтверждающихДокументов</Catalog>
+			<Catalog>ВидыЗанятий</Catalog>
+			<Catalog>ВременныеСлоты</Catalog>
 			<Document>Занятие</Document>
 			<Document>ОтметкиПосещаемости</Document>
 			<Document>ПодтверждениеПропуска</Document>
