@@ -120,10 +120,15 @@
         ПО Посещения.Занятие = Подтверждения.Занятие
             И Посещения.Студент = Подтверждения.Студент
             И Посещения.Регистратор = Подтверждения.ОтметкиПосещаемости
+        ЛЕВОЕ СОЕДИНЕНИЕ Справочник.УчебныеПериоды КАК УчебныеПериоды
+        ПО УчебныеПериоды.Ссылка = &amp;УчебныйПериод
 ГДЕ
     Посещения.Активность
-    И (&amp;НачалоПериода = ДАТАВРЕМЯ(1, 1, 1) ИЛИ Занятия.Дата &gt;= &amp;НачалоПериода)
-    И (&amp;КонецПериода = ДАТАВРЕМЯ(1, 1, 1) ИЛИ Занятия.Дата &lt;= КОНЕЦПЕРИОДА(&amp;КонецПериода, ДЕНЬ))</query>
+    И (УчебныеПериоды.Ссылка ЕСТЬ NULL
+        И (&amp;НачалоПериода = ДАТАВРЕМЯ(1, 1, 1) ИЛИ Занятия.Дата &gt;= &amp;НачалоПериода)
+        И (&amp;КонецПериода = ДАТАВРЕМЯ(1, 1, 1) ИЛИ Занятия.Дата &lt;= КОНЕЦПЕРИОДА(&amp;КонецПериода, ДЕНЬ))
+        ИЛИ Занятия.Дата МЕЖДУ УчебныеПериоды.НачалоПериода
+            И КОНЕЦПЕРИОДА(УчебныеПериоды.ОкончаниеПериода, ДЕНЬ))</query>
 	</dataSet>
 	<totalField>
 		<dataPath>Присутствия</dataPath>
@@ -146,7 +151,7 @@
 		<title xsi:type="v8:LocalStringType">
 			<v8:item>
 				<v8:lang>ru</v8:lang>
-				<v8:content>Период занятий</v8:content>
+				<v8:content>Даты без учебного периода</v8:content>
 			</v8:item>
 		</title>
 		<valueType>
@@ -184,6 +189,22 @@
 		<value xsi:nil="true"/>
 		<useRestriction>true</useRestriction>
 		<expression>&amp;Период.ДатаОкончания</expression>
+		<availableAsField>false</availableAsField>
+		<use>Always</use>
+	</parameter>
+	<parameter>
+		<name>УчебныйПериод</name>
+		<title xsi:type="v8:LocalStringType">
+			<v8:item>
+				<v8:lang>ru</v8:lang>
+				<v8:content>Учебный период</v8:content>
+			</v8:item>
+		</title>
+		<valueType>
+			<v8:Type xmlns:d4p1="http://v8.1c.ru/8.1/data/enterprise/current-config">d4p1:CatalogRef.УчебныеПериоды</v8:Type>
+		</valueType>
+		<value xsi:nil="true"/>
+		<useRestriction>false</useRestriction>
 		<availableAsField>false</availableAsField>
 		<use>Always</use>
 	</parameter>
@@ -237,6 +258,11 @@
 						<v8:variant xsi:type="v8:StandardPeriodVariant">ThisMonth</v8:variant>
 					</dcscor:value>
 					<dcsset:userSettingID>3bc7d57a-ebc6-5abf-a4e7-8be82f7b21b3</dcsset:userSettingID>
+				</dcscor:item>
+				<dcscor:item xsi:type="dcsset:SettingsParameterValue">
+					<dcscor:parameter>УчебныйПериод</dcscor:parameter>
+					<dcscor:value xsi:nil="true"/>
+					<dcsset:userSettingID>f1d0ec8d-8935-569b-9506-00632f106213</dcsset:userSettingID>
 				</dcscor:item>
 			</dcsset:dataParameters>
 			<dcsset:outputParameters>
