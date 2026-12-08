@@ -25,6 +25,7 @@
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ПереводСтудента</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Document.ОтчислениеСтудента</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">AccumulationRegister.ЧисленностьГрупп</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.ОснованияОтчисления</xr:Item>
 			</Content>
 		</Properties>
 		<ChildObjects/>

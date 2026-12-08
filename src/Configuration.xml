@@ -278,6 +278,7 @@
 			<Catalog>ВидыПодтверждающихДокументов</Catalog>
 			<Catalog>ВидыЗанятий</Catalog>
 			<Catalog>ВременныеСлоты</Catalog>
+			<Catalog>ОснованияОтчисления</Catalog>
 			<Document>Занятие</Document>
 			<Document>ОтметкиПосещаемости</Document>
 			<Document>ПодтверждениеПропуска</Document>
